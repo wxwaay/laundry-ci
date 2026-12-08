@@ -1,5 +1,5 @@
 TARIF_LAYANAN = {
-    "cuci_komplit": 9000,
+    "cuci_komplit": 7000,
     "setrika_saja": 5000,
     "cuci_kering": 6000,
 }
